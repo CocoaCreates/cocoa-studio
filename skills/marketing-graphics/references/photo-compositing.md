@@ -1,0 +1,21 @@
+# Photo compositing standard (all action-photo graphics)
+
+Terrence's standing direction: cut-outs must meet the highest professional standard, and action shots keep their context (hair, the arena, and the other athletes who make the photo work).
+
+## Technique: plate + matching cut-out ("woven type")
+1. **Pick the right photo.** Prefer a sharp, well-lit action frame where the featured athlete is clearly separated. Use the largest source available. Sidearm sites serve WebP even when the URL says .jpg; convert it to a real JPEG before opening it in Photoshop.
+2. **Upscale first.** Resize the image to 200% with Preserve Details before any selection.
+3. **Cut the featured athlete(s).** Run Select Subject, intersect it with a hand-traced polygon that follows the athlete's silhouette (feather 3 px), then Refine Edge: smart radius about 7 px for hair, shift edge -8%, color decontamination on, output to a new layer with a mask. Never use straight-line polygon cuts through a person, and never crop a person off with a hard edge.
+4. **Keep the full photo as the plate.** Rebuild the plate from the original file with the identical resample steps so it lines up pixel for pixel. The background, crowd, defenders and teammates stay.
+5. **Stack** from top to bottom: info text, bottom gradient, cut-out, big display type, grade, plate. The type sits between the plate and the cut-out, so it weaves behind the athletes.
+6. **Grade both layers the same.** Apply the client-color grade (for example, primary color on Multiply at about 55%) to the plate, and clip the same grade to the cut-out. If they differ, a tonal seam shows wherever the mask crosses a person.
+7. **Check every letter.** Zoom to 100% wherever type meets a person. Fix any straight seam or sliver by editing the cut-out's mask with a soft edge, or let the letter sit in front.
+8. **Legibility.** Put info text over a soft gradient, not a solid band that chops the athletes. Display type should still read as words.
+
+## Photos
+For spec and outreach work, photos may come from the school's public athletics site when Terrence asks for them. Use real names only from the official roster. Official logo files are still used only if the client supplied them.
+
+## Workflow notes for Photoshop on the Mac
+- Run scripts from File > Scripts > Browse.
+- Write each script revision to a new file name. The file picker greys out files edited in place.
+- Save the working doc as a PSD before reopening its source. `app.open` on a file that is already open returns the same document.

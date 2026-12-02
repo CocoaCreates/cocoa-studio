@@ -1,0 +1,30 @@
+{
+  "slug": "alcorn-state",
+  "name": "Alcorn State University Athletics",
+  "short": "Alcorn State",
+  "nickname": "Braves",
+  "women_nickname": "Lady Braves",
+  "level": "HBCU D1",
+  "conference": "SWAC",
+  "website": "https://alcornsports.com",
+  "stage": "followed-up",
+  "brand": {
+    "primary": { "hex": "#492D68", "name": "Purple" },
+    "accent": { "hex": "#CE8E00", "name": "Gold" },
+    "on_primary": "#FFFFFF",
+    "on_accent": "#1A1026",
+    "display_font": "Futura Condensed ExtraBold (Mac system font, stand-in)",
+    "body_font": "Helvetica Neue",
+    "confidence": "estimated"
+  },
+  "venues": [
+    { "name": "Davey L. Whitney Complex", "sports": ["men's basketball", "women's basketball"] }
+  ],
+  "sources": {
+    "primary": "https://alcornsports.com (theme color #492d68, header purple rgb(73,45,104))",
+    "accent": "https://alcornsports.com header gold rgb(206,142,0)",
+    "schedule": "https://alcornsports.com/sports/womens-basketball/schedule",
+    "roster": "https://alcornsports.com/sports/womens-basketball/roster"
+  },
+  "open_questions": ["Official HEX/PMS values and typefaces", "Social handle", "Board specs at Davey L. Whitney Complex", "Logo files (not supplied; using school name set in type)"]
+}
