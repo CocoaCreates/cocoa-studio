@@ -20,5 +20,14 @@ For spec and outreach work, photos may come from the school's public athletics s
 - Write each script revision to a new file name. The file picker greys out files edited in place.
 - Save the working doc as a PSD before reopening its source. `app.open` on a file that is already open returns the same document.
 
+## Preferred route: Higgsfield layout + real athletes (hybrid)
+Terrence approved this on 2026-12-02 after comparing all three methods. It is the default for action-photo graphics.
+1. Generate the layout in Higgsfield (gpt_image_2_6) with the real action photo as the reference. Write out the exact text, palette and style in the prompt. This sets the composition, background, lighting and type.
+2. Ask Higgsfield for an empty version of that layout: every player removed, the background, type and text kept exactly. Upscale it to 2K.
+3. Run Higgsfield remove_background on the original photo (for the real athletes) and on the generated layout (for alignment). Find the scale and position that best overlap the two mattes (IoU search).
+4. Composite at the final size: the empty layout, then a soft contact shadow, then the real athletes color-matched to the layout's grade (keep the original contrast), then the layout's text and panels restored on top.
+5. Check at 100%: faces, hair edges against the type, and spelling. Source sharpness is the limit, so ask the school's sports information office for full-resolution originals when you can.
+Do not deliver AI-redrawn athletes (Higgsfield-only output) as final. Terrence found small inaccuracies in them.
+
 ## When the photo is crowded: Higgsfield route
 If Photoshop cut-outs cannot get clean edges where the type meets the players (for example in busy, overlapping action), generate the finished still in Higgsfield (gpt_image_2_6) with the real action photo as the reference image. Write out the exact text, palette and layout in the prompt, and tell it to keep faces, hair and uniforms as photographed. Then upscale to 2K and export at the exact canvas size. Check each result at 100%: spelling, clipped text, and whether every athlete still looks like themselves. Tell Terrence the athletes are AI re-renders before anything is posted. (Terrence approved this route on 2026-12-02 for the Alcorn State pack.)
