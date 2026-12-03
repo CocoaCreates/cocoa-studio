@@ -19,3 +19,6 @@ For spec and outreach work, photos may come from the school's public athletics s
 - Run scripts from File > Scripts > Browse.
 - Write each script revision to a new file name. The file picker greys out files edited in place.
 - Save the working doc as a PSD before reopening its source. `app.open` on a file that is already open returns the same document.
+
+## When the photo is crowded: Higgsfield route
+If Photoshop cut-outs cannot get clean edges where the type meets the players (for example in busy, overlapping action), generate the finished still in Higgsfield (gpt_image_2_6) with the real action photo as the reference image. Write out the exact text, palette and layout in the prompt, and tell it to keep faces, hair and uniforms as photographed. Then upscale to 2K and export at the exact canvas size. Check each result at 100%: spelling, clipped text, and whether every athlete still looks like themselves. Tell Terrence the athletes are AI re-renders before anything is posted. (Terrence approved this route on 2026-12-02 for the Alcorn State pack.)
