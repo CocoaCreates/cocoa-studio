@@ -20,3 +20,5 @@ description: Publishes a Cocoa client page or graphics set to preview.cocoacreat
 5. **Hand off** the live URL. If the work came from a client file, add the URL to `client.json` → `deliverables`.
 
 Never delete or overwrite another client's folder. Never change `netlify.toml`, the root `index.html` or DNS without Terrence's OK.
+
+Before publishing any page that sits under a proposal, add the back-to-proposal bar and bottom button from `../studio-standards/references/back-to-proposal.html`.

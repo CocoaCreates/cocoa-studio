@@ -1,0 +1,25 @@
+<!-- Back-to-proposal bar. Required on EVERY page that sits under a proposal
+(graphics packs, spec pages, decks, galleries: anything at /<slug>/<sub>/).
+1. In <head>: set the colors to the school's palette (dark background + accent), then paste the <style>.
+2. Right after <body> (after the "Private preview" strip if the page has one): paste the <nav class="backbar">.
+3. Right before <footer> (or </body>): paste the <div class="bb-end"> button.
+Use the absolute link /<slug>/ (for example /alcorn-state-game-day/), never ../, so it works at any depth.
+Name the school, and give the page's name in the right-hand label. -->
+<style>:root{--bb-bg:#1A1026;--bb-accent:#E5B54A}</style>
+<style>
+.backbar{position:sticky;top:0;z-index:50;background:var(--bb-bg);border-bottom:1px solid rgba(255,255,255,.12);font-family:var(--bb-font,'Barlow Condensed','Arial Narrow',Arial,sans-serif)}
+.backbar .bb-in{max-width:1180px;margin:0 auto;padding:0 24px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.backbar a{display:inline-flex;align-items:center;gap:10px;color:var(--bb-accent);text-decoration:none;font-weight:800;font-size:16px;letter-spacing:.4px;text-transform:uppercase}
+.backbar a:hover{text-decoration:underline;text-underline-offset:4px}
+.backbar a:focus-visible,.bb-end a:focus-visible{outline:3px solid var(--bb-accent);outline-offset:4px}
+.backbar .bb-arrow{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:999px;background:var(--bb-accent);color:var(--bb-bg);font-size:17px;line-height:1}
+.backbar .bb-sub{color:rgba(255,255,255,.7);font-size:13px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
+.bb-end{background:var(--bb-bg);text-align:center;padding:40px 24px 48px}
+.bb-end a{display:inline-flex;align-items:center;gap:10px;background:var(--bb-accent);color:var(--bb-bg);font-family:var(--bb-font,'Barlow Condensed','Arial Narrow',Arial,sans-serif);font-weight:800;font-size:17px;letter-spacing:.4px;text-transform:uppercase;text-decoration:none;padding:15px 28px;border-radius:999px}
+.bb-end a:hover{filter:brightness(1.08)}
+@media (max-width:560px){.backbar .bb-sub,.backbar .bb-school{display:none}}
+</style>
+
+<nav class="backbar" aria-label="Back to the proposal"><div class="bb-in"><a href="/SLUG/"><span class="bb-arrow" aria-hidden="true">←</span>Back to the <span class="bb-school">SCHOOL </span>proposal</a><span class="bb-sub">PAGE NAME</span></div></nav>
+
+<div class="bb-end"><a href="/SLUG/">← Back to the SCHOOL proposal</a></div>

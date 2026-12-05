@@ -38,3 +38,5 @@ The spec page itself is HTML. The board pieces on it must come from the tools th
 ## 4. Record and hand off
 - Add `{ "type": "spec", "url": ..., "date": ... }` to `deliverables`, and set `stage` to `spec-sent` only after Terrence confirms he sent it.
 - Give the team member the clean link and the partner-mode link to pass to Terrence.
+
+Before publishing any page that sits under a proposal, add the back-to-proposal bar and bottom button from `../studio-standards/references/back-to-proposal.html`.

@@ -22,3 +22,5 @@ description: Makes on-brand athletic marketing graphics for a Cocoa client. Cove
    - Send the PNGs to the team member.
 
 Use athlete photos from the school's public athletics site only when Terrence asks (spec and outreach work), with names from the official roster. Never use official logo files unless the client supplied them in `clients/<slug>/assets/`.
+
+Before publishing any page that sits under a proposal, add the back-to-proposal bar and bottom button from `../studio-standards/references/back-to-proposal.html`.

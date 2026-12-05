@@ -30,6 +30,7 @@ Cocoa Creative (CEO and Creative Director: Terrence Thames) builds game day vide
 - Every page must work at phone width (390px) with no sideways scroll.
 - Respect `prefers-reduced-motion`.
 - Client pages carry `noindex, nofollow`.
+- Every page under a proposal (graphics packs, spec pages, decks, galleries) has a way back: a pinned "← Back to the [School] proposal" bar at the top and a matching button at the bottom, in the school's colors, linking to `/<slug>/`. Copy it from `references/back-to-proposal.html` (Terrence, 2026-12-05).
 
 ## Where things live
 
