@@ -2,7 +2,9 @@
 
 Use whichever of these is connected in the session.
 
-## Higgsfield (claude.ai connector)
+## Higgsfield (claude.ai connector): primary for motion
+Higgsfield is the studio default for motion as well as stills (2026-12-05). Animate from the approved still (image-to-video) and run `../../marketing-graphics/references/higgsfield-accuracy.md`. After Effects below is secondary.
+
 - Best for: branded abstract background plates (light streaks and particles in the client's colors), crowd and arena atmosphere b-roll, and hype-open draft cuts.
 - Start the session by calling its preset/instructions tool as its server instructions direct.
 - Check the cost estimate before generating. Keep spec work to a few short clips.
