@@ -44,13 +44,14 @@ Cocoa Creative (CEO and Creative Director: Terrence Thames) builds game day vide
 ## Connected tools the team may use
 
 - GitHub (the cocoa-previews and cocoa-studio repos) and Netlify (the cocoa-previews site) for publishing.
-- Higgsfield for AI motion and video backgrounds, b-roll style plates and hype-open drafts.
-- Adobe (Photoshop, Express) for image cleanup, cutouts, resizing and social variations.
-- After Effects MCP, on a designer's own machine with After Effects installed, for production motion comps and renders.
+- **Higgsfield is the primary tool for all content, stills and motion** (Terrence, 2026-12-05). It works the same for every team member who sends a request, and its results look best. Use it for game day posts, final scores, announcements, posters, email headers, board moments, hype opens, plates and b-roll.
+- Secondary: Adobe (Photoshop, Express) for cleanup, exact resizes and print prep; After Effects (on a designer's Mac) for template-driven motion comps; Illustrator for vector marks and patterns. Use these only when a request names them or a piece truly needs them.
+- **Accuracy comes first with Higgsfield stills.** Generate from the real photo as the reference and follow the accuracy check in `../marketing-graphics/references/higgsfield-accuracy.md` before anything ships.
 - **Design requests use only the tools named in the request.** Each request in Studio HQ carries a tool per piece (`assetPlan[].tool`: Photoshop, Illustrator, Higgsfield, After Effects, or Higgsfield + After Effects) and a style template. Build every piece in exactly that tool and in that style.
 - **Never substitute.** Do not build a requested design as hand-coded HTML/CSS rendered to an image, and do not use Claude's own Design artifact type or any other Claude-native design tool in place of the requested one. HTML/CSS is only for web pages (proposal sites, spec pages, contact sheets) or when the request itself picks it.
 - **When a requested tool can't be reached** (a connector refuses, After Effects needs the designer's Mac, a file can't be fetched), stop that piece and ask instead of substituting: set the request's `status` to `needs-answer` and write the question (see "Questions on requests" below).
-- "Claude decides per piece" in a request means choose among the connected tools listed above, never HTML/CSS.
+- "Claude decides per piece" in a request means Higgsfield first, and another connected tool only where it clearly fits better. Never HTML/CSS.
+- Studio HQ's request form defaults every piece to Higgsfield. Team members can still pick a secondary tool for any piece, and that pick is followed.
 
 ## Questions on requests (Studio HQ)
 
