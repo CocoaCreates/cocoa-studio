@@ -19,11 +19,12 @@ Inputs: `clients/<slug>/client.json` and `../studio-standards/references/pricing
   8. High school.
   9. À la carte.
   10. What's included.
-  11. Terms.
+  11. Terms. Include a "Past work" callout with the two Drake portfolio folder links (see `references/past-work.html`).
   12. Next steps, in the primary color, with Terrence's contact: Terrence@CocoaCreates.com · 319-389-6266.
 - **Interactive site:** copy `proposal-site-template.html` to `cocoa-previews/<slug>/index.html`, then:
   - Swap the CSS color variables, fonts, names, venue and rights holder.
   - Keep the PACKAGES and ADDONS arrays in sync with pricing.md.
+  - Add the **Past work** block from `references/past-work.html`. Every proposal gets it (Terrence, 2026-12-03). Put it right below the spec work, inside the spec section, and add a "Past work" nav link. It links the two client-facing Drake portfolio folders: "01 – Game Day Video & Motion Graphics" and "02 – Social & Print Graphics". If either folder changes, update the counts and tags to match its contents, and keep both shared view-only by link.
   - Publish with the publish-preview skill.
 
 ## Tailor it to the client
