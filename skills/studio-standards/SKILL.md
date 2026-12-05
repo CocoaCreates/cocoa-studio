@@ -19,6 +19,7 @@ Cocoa Creative (CEO and Creative Director: Terrence Thames) builds game day vide
 - Never say Cocoa is in Iowa. If location comes up, say "the Heartland".
 - No free offers. Spec work is made only for a client Terrence has already met, and only when the client file says `stage` is `met` or later.
 - Use real facts about the client. Never invent statistics, quotes, player names, sponsors or partner logos. Use clearly marked stand-ins: "Player Name", "Opponent", a dashed "Partner logo" panel.
+- Never name the programs or tools used to make the work (Higgsfield, Photoshop, After Effects, Illustrator, AI and so on) on client-facing pages, captions, notes or emails. Describe the style and the result only (Terrence, 2026-12-05).
 - Never use a client's official logo files unless the client supplied them (they live in `clients/<slug>/assets/`). Until then, use the school name set in the brand display face.
 
 ## Design rules

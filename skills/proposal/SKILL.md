@@ -24,7 +24,7 @@ Inputs: `clients/<slug>/client.json` and `../studio-standards/references/pricing
 - **Interactive site:** copy `proposal-site-template.html` to `cocoa-previews/<slug>/index.html`, then:
   - Swap the CSS color variables, fonts, names, venue and rights holder.
   - Keep the PACKAGES and ADDONS arrays in sync with pricing.md.
-  - Add the **Past work** block from `references/past-work.html`. Every proposal gets it (Terrence, 2026-12-03). Put it right below the spec work, inside the spec section, and add a "Past work" nav link. It links the two client-facing Drake portfolio folders: "01 – Game Day Video & Motion Graphics" and "02 – Social & Print Graphics". If either folder changes, update the counts and tags to match its contents, and keep both shared view-only by link.
+  - Add the **Past work** block from `references/past-work.html`. Every proposal gets it (Terrence, 2026-12-03). Put it right below the spec work (or right after "why" when there is no spec section), before the packages, and add a "Past work" nav link. It links the two client-facing Drake portfolio folders: "01 – Game Day Video & Motion Graphics" and "02 – Social & Print Graphics". If either folder changes, update the counts and tags to match its contents, and keep both shared view-only by link.
   - Publish with the publish-preview skill.
 
 ## Tailor it to the client
