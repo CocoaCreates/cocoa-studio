@@ -13,7 +13,7 @@ description: Makes on-brand athletic marketing graphics for a Cocoa client. Cove
    - Use the visual language of the spec page: skewed accent stripes, big condensed display type and a deep-color base.
    - Put text over imagery only on a solid or gradient backing.
    - Any graphic built on an action photo follows `references/photo-compositing.md`: professional cut-outs with hair kept, the full photo and surrounding athletes kept as the plate, and type woven between them.
-3. **Export** PNG/JPG at 2x from that tool. Board opens and logo moments follow `../spec-board/references/logo-reveal-loop.md`. Motion versions come from the requested motion tool: Higgsfield by default (video generation from the still or photo), After Effects only when named (see `../spec-board/references/motion-tools.md`). After Effects runs on the designer's Mac.
+3. **Export** PNG/JPG at 2x from that tool. Board opens and logo moments follow `../spec-board/references/logo-reveal-loop.md`; crowd prompts follow `../spec-board/references/crowd-prompts.md`. Motion versions come from the requested motion tool: Higgsfield by default (video generation from the still or photo), After Effects only when named (see `../spec-board/references/motion-tools.md`). After Effects runs on the designer's Mac.
 4. **Variants:** make clean and partner versions when asked. The partner version gets a "Presented by [Partner logo]" lockup at the bottom.
 5. **Check** each PNG yourself: nothing cut off, contrast OK, no typos in names or dates.
 6. **Deliver:**
