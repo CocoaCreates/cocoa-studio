@@ -30,6 +30,7 @@ Make spec work only for clients whose `stage` is `met` or later. If the stage is
 
 ## 3. Upgrade motion (when tools are connected)
 Follow `references/motion-tools.md`:
+- **Welcome / board open, ribbon and scorer's table logo moments:** always use the logo reveal loop template in `references/logo-reveal-loop.md` (built from the UT Arlington welcome open).
 - **Higgsfield (primary):** generate board moments, branded plates, hype opens and crowd b-roll, checked with `../marketing-graphics/references/higgsfield-accuracy.md`. Place stills or loops into the spec page as `<video autoplay muted loop playsinline>` with a still poster.
 - **After Effects MCP** (designer's machine): build production comps per element at the real board pixel size, then render MP4s and PNG stills. Add them to the page or to a download package.
 - **Photoshop / Adobe:** cut out player photos the client supplied, resize to every canvas, and make social variations.
