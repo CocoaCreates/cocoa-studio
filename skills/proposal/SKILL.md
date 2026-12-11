@@ -20,11 +20,13 @@ Inputs: `clients/<slug>/client.json` and `../studio-standards/references/pricing
   9. À la carte.
   10. What's included.
   11. Terms. Include a "Past work" callout with the two Drake portfolio folder links (see `references/past-work.html`).
-  12. Next steps, in the primary color, with Terrence's contact: Terrence@CocoaCreates.com · 319-389-6266.
+  12. Your choices, in the primary color: what they'd like to explore, the link to their proposal page to send their picks, and Terrence's contact: Terrence@CocoaCreates.com · 319-389-6266.
 - **Interactive site:** copy `proposal-site-template.html` to `cocoa-previews/<slug>/index.html`, then:
   - Swap the CSS color variables, fonts, names, venue and rights holder.
   - Keep the PACKAGES and ADDONS arrays in sync with pricing.md.
   - Add the **Past work** block from `references/past-work.html`. Every proposal gets it (Terrence, 2026-12-03). Put it right below the spec work (or right after "why" when there is no spec section), before the packages, and add a "Past work" nav link. It links the two client-facing Drake portfolio folders: "01 – Game Day Video & Motion Graphics" and "02 – Social & Print Graphics". If either folder changes, update the counts and tags to match its contents, and keep both shared view-only by link.
+  - End the page with the **Send your choices** section (the NC Central format, Terrence, 2026-12-11), never a "Next steps" list. The template already has it; for any other page, build it with `send_choices.py` (`section()`, `CSS`, `SCRIPT`). It shows the client's picks from the estimate, "We're also interested in" options, notes, their name, email and title, and one "Send our choices to Cocoa Creative" button. Set the school name in the section, call `renderSend(lines, total, from, board)` from the estimate code, and link "Send your choices" (`#send`) in the nav.
+  - The button posts to the site's `proposal-choices` form. Netlify emails every submission to Terrence@CocoaCreates.com and info@cocoacreates.com, and the page shows a thank-you with what they sent. Keep the form name `proposal-choices` so those notifications cover every proposal. Don't use mailto buttons for this.
   - Publish with the publish-preview skill.
 
 ## Tailor it to the client
